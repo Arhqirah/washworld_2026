@@ -1,0 +1,59 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #3edc81 0%, #ff7e3f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.button-group {
+  display: flex;
+  margin-top: 40vh;
+}
+
+.login-btn, .create-btn {
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 0.7em 2.2em;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.login-btn {
+  background: #22c55e;
+  color: #fff;
+  border-radius: 4px 0 0 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  z-index: 1;
+}
+
+.create-btn {
+  background: #888888cc;
+  color: #e0e0e0;
+  border-radius: 0 4px 4px 0;
+  margin-left: -4px;
+}
+
+.login-btn.active {
+  background: #22c55e;
+  color: #fff;
+}
+
+.create-btn.active {
+  background: #fff;
+  color: #22c55e;
+}

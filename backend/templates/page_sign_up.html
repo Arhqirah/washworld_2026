@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Washworld</title>
+</head>
+<body>
+    <div class="signup-container">
+        <h1>Sign Up</h1>
+        <form action="/sign-up" method="POST">
+            <label for="user_first_name">Name</label>
+            <input name="user_first_name" id="user_first_name" type="text" placeholder="Your name" required minlength="2" maxlength="50">
+            <label for="em">Email</label>
+            <input name="em" id="em" type="email" placeholder="you@email.com" required>
+            <label for="password">Password</label>
+            <input name="password" id="password" type="password" placeholder="Password" required minlength="8" maxlength="50">
+            <button type="submit">Sign up</button>
+        </form>
+    </div>
+</body>
+</html>
